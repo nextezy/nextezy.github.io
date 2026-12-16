@@ -390,3 +390,13 @@ figure.hsfig figcaption{font-size:15px;color:var(--dim);margin-top:8px}
 .mm li:first-child{border-top:0;padding-top:2px}
 .mm .mt{display:block;color:var(--fg);font-weight:600}
 .mm .mw{display:block;color:var(--muted);font-size:17px;margin-top:3px}
+
+/* переключатель игры в шапке */
+.top .wrap{justify-content:flex-start}.top .soc{margin-left:auto}
+.games{display:flex;gap:4px;background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:4px;margin-left:18px}
+.game{padding:7px 16px;border-radius:9px;font-weight:700;font-size:16px;color:var(--muted);text-decoration:none;transition:color .15s,background .15s}
+.game.on{background:var(--accent);color:#fff}.game:hover:not(.on){color:var(--fg)}
+@media(max-width:640px){.games{margin-left:8px;padding:3px;border-radius:10px}.game{padding:5px 9px;font-size:14px;border-radius:8px}}
+@media(max-width:480px){.top .wrap{flex-wrap:wrap;row-gap:10px}.games{order:3;width:100%;margin-left:0}.game{flex:1;text-align:center}}
+.soon{border:1px dashed var(--line2);border-radius:16px;padding:40px 24px;text-align:center;color:var(--muted);font-size:18px;background:var(--s1)}
+.soon b{display:block;color:var(--fg);font-size:22px;margin-bottom:6px}
