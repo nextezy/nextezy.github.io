@@ -49,6 +49,7 @@
   .path{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:var(--s2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;word-break:break-all}
   .stg td:first-child{white-space:nowrap;font-weight:600;color:var(--accent-3)}
 </style>
+<style>.rules li:has(.shots){align-items:start}.rules li>span{min-width:0}.rules li .shots{margin:14px 0 2px}.rules li figure.shot img{max-height:300px;height:auto}</style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="brand" aria-label="Nextezy, на главную" href="/"><img class="brand-pic" src="/assets/sextezy-point.webp?v=2" alt="" width="365" height="200"><span class="logo">Nextezy</span></a><nav class="games" aria-label="Игра"><a class="game" href="/">PoE 1</a><a class="game on" aria-current="page" href="/poe2/">PoE 2</a></nav><nav class="soc" aria-label="Nextezy в соцсетях">
@@ -92,12 +93,12 @@
 <h2 id="install">Как установить</h2>
 <ol class="rules">
 <li><span>Скачай архив и распакуй его.</span></li>
-<li><span>Открой папку <span class="path">Документы\My Games\Path of Exile 2</span> и зайди в папку <b>BuildPlanner</b>. Если её нет, создай с таким же названием.</span></li>
-<li><span>Закинь туда все 5 файлов .build.</span></li>
+<li><span>Открой папку <span class="path">Документы\My Games\Path of Exile 2</span> и зайди в папку <b>BuildPlanner</b>. Если её нет, создай с таким же названием.<div class="shots"><figure class="shot"><button type="button" aria-label="Открыть: Папка Path of Exile 2 с папкой BuildPlanner"><img src="img/inst-folder.webp" alt="Папка Path of Exile 2 с папкой BuildPlanner" width="819" height="688" loading="lazy"></button><figcaption>Папка Path of Exile 2 с папкой BuildPlanner</figcaption></figure></div></span></li>
+<li><span>Закинь туда все 5 файлов .build.<div class="shots"><figure class="shot"><button type="button" aria-label="Открыть: Все 5 этапов в папке BuildPlanner"><img src="img/inst-files.webp" alt="Все 5 этапов в папке BuildPlanner" width="771" height="370" loading="lazy"></button><figcaption>Все 5 этапов в папке BuildPlanner</figcaption></figure></div></span></li>
 <li><span>Зайди в игру и открой дерево пассивных умений (клавиша P).</span></li>
-<li><span>Нажми синюю иконку Build Planner в левом верхнем углу дерева.</span></li>
-<li><span>Выбери нужный этап из списка.</span></li>
-<li><span>Игра подсветит на дереве пассивки, которые нужно брать, и покажет камни этого этапа.</span></li>
+<li><span>Нажми синюю иконку Build Planner в левом верхнем углу дерева.<div class="shots"><figure class="shot"><button type="button" aria-label="Открыть: Иконка Build Planner в левом верхнем углу дерева"><img src="img/inst-icon.webp" alt="Иконка Build Planner в левом верхнем углу дерева" width="1600" height="898" loading="lazy"></button><figcaption>Иконка Build Planner в левом верхнем углу дерева</figcaption></figure></div></span></li>
+<li><span>Выбери нужный этап из списка.<div class="shots"><figure class="shot"><button type="button" aria-label="Открыть: Список этапов в планировщике билдов"><img src="img/inst-list.webp" alt="Список этапов в планировщике билдов" width="1600" height="898" loading="lazy"></button><figcaption>Список этапов в планировщике билдов</figcaption></figure></div></span></li>
+<li><span>Игра подсветит на дереве пассивки, которые нужно брать, и покажет камни этого этапа.<div class="shots"><figure class="shot"><button type="button" aria-label="Открыть: Пассивки этапа подсвечены на дереве"><img src="img/inst-tree.webp" alt="Пассивки этапа подсвечены на дереве" width="1600" height="1017" loading="lazy"></button><figcaption>Пассивки этапа подсвечены на дереве</figcaption></figure><figure class="shot"><button type="button" aria-label="Открыть: Камни этапа в окне камней поддержки"><img src="img/inst-gems.webp" alt="Камни этапа в окне камней поддержки" width="1600" height="938" loading="lazy"></button><figcaption>Камни этапа в окне камней поддержки</figcaption></figure></div></span></li>
 </ol>
 <div class="hint"><p><b>Нет папки My Games?</b> У многих «Документы» лежат в OneDrive, тогда путь такой: <span class="path">C:\Users\имя\OneDrive\Documents\My Games\Path of Exile 2\BuildPlanner</span></p></div>
 <div class="hint"><p><b>Этапы не появились в игре?</b> Перезапусти игру. Файлы должны лежать именно в папке BuildPlanner, а не рядом с ней.</p></div>
@@ -115,6 +116,7 @@
     </article>
   </div>
 </div></main>
+<div class="lb" id="lb" hidden><img id="lbimg" alt=""><p id="lbcap"></p></div>
 <footer><div class="wrap foot">
   <div class="foot-top"><span>© Nextezy, 2026</span><a href="/privacy/">Политика конфиденциальности</a></div>
   <p class="foot-note">Сайт не связан с Grinding Gear Games. Path of Exile является товарным знаком Grinding Gear Games. Скриншоты из игры используются в информационных целях.</p>
@@ -140,6 +142,15 @@
   window.addEventListener("scroll",update,{passive:true});
   window.addEventListener("resize",function(){first=true;place();});
   update();
+})();
+</script>
+<script>
+(function(){
+  var lb=document.getElementById("lb"), im=document.getElementById("lbimg"), cap=document.getElementById("lbcap");
+  lb.hidden=false;
+  document.addEventListener("click",function(e){ var b=e.target.closest("figure.shot button"); if(!b) return; var i=b.querySelector("img"); im.src=i.src; cap.textContent=i.alt; lb.classList.add("open"); });
+  lb.addEventListener("click",function(){ lb.classList.remove("open"); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") lb.classList.remove("open"); });
 })();
 </script>
 <script src="/assets/hero.js?v=20261103-1"></script>
