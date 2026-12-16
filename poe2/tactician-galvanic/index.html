@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XQY86457FN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XQY86457FN');
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Электризующие снаряды на Тактике (арбалет, самострел): мини-гайд PoE 2 | Nextezy</title>
+<meta name="description" content="Мини-гайд на Тактика с арбалетом (самострелом) в пое 2 (Path of Exile 2, PoE 2) 1.0: Электризующие снаряды (Galvanic Rounds) и Штормовые болты. 5 этапов для Build Planner в игре и PoB.">
+<meta property="og:title" content="Электризующие снаряды на Тактике: мини-гайд PoE 2">
+<meta property="og:description" content="Мини-гайд на Тактика с арбалетом (самострелом) в пое 2 (Path of Exile 2, PoE 2) 1.0: Электризующие снаряды (Galvanic Rounds) и Штормовые болты. 5 этапов для Build Planner в игре и PoB.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://nextezy.com/poe2/tactician-galvanic/">
+<meta property="og:site_name" content="Nextezy">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://nextezy.com/poe2/tactician-galvanic/img/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://nextezy.com/poe2/tactician-galvanic/">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/style.css?v=20261216-1">
+<style>
+  .mtoc{display:none;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 30px;font-size:17px}
+  .mtoc h4{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--dim);margin:0 0 8px}
+  .mtoc ol{margin:0;padding-left:22px;gap:4px}.mtoc a{text-decoration:none}
+  @media (max-width:980px){.mtoc{display:block}}
+  .dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 10px}
+  @media (max-width:640px){.dl{grid-template-columns:1fr}}
+  .dlb{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg);background:var(--s1);border:1px solid var(--line2);border-radius:14px;padding:16px 18px;transition:border-color .2s,background .2s}
+  .dlb:hover{border-color:var(--accent);background:var(--accent-soft)}
+  .dlb .ic{width:46px;height:46px;border-radius:12px;background:var(--accent);color:#fff;display:grid;place-items:center;flex:none}
+  .dlb.pob .ic{background:var(--s3)}
+  .dlb b{display:block;font-size:18px}.dlb small{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+  .hint{background:var(--s1);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;padding:14px 18px;margin:14px 0;font-size:17px}
+  .hint p{margin:0}
+  .warnbox{border-left-color:var(--warn)}
+  .path{font-family:ui-monospace,Consolas,monospace;font-size:15px;background:var(--s2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;word-break:break-all}
+  .stg td:first-child{white-space:nowrap;font-weight:600;color:var(--accent-3)}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" aria-label="Nextezy, на главную" href="/"><img class="brand-pic" src="/assets/sextezy-point.webp?v=2" alt="" width="365" height="200"><span class="logo">Nextezy</span></a><nav class="games" aria-label="Игра"><a class="game" href="/">PoE 1</a><a class="game on" aria-current="page" href="/poe2/">PoE 2</a></nav><nav class="soc" aria-label="Nextezy в соцсетях">
+    <a href="https://www.youtube.com/@Nextezy/videos" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><img src="/assets/icon-youtube.png" alt="" width="30" height="21"></a>
+    <a href="https://t.me/nextezy1" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><img src="/assets/icon-telegram.png" alt="" width="28" height="28"></a>
+    <a href="https://www.twitch.tv/nextezy1" target="_blank" rel="noopener" title="Twitch" aria-label="Twitch"><img src="/assets/icon-twitch.png" alt="" width="28" height="28"></a>
+    <a href="https://discord.gg/pRnzf7ZGDk" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><img src="/assets/icon-discord.png" alt="" width="28" height="28"></a>
+  </nav></div></header>
+
+<section class="hero"><div class="hero-bg" data-video="/assets/hero.mp4?v=2" aria-hidden="true"></div><div class="wrap has-thumb">
+  <div class="crumbs"><span class="chip">PoE 2 · 1.0</span><span class="chip">Тактик</span><span class="chip">Молния</span><span class="chip">Снаряды</span><span class="chip">Самострел (арбалет)</span><span class="chip">Стартер</span><span class="chip">Мини-гайд</span></div>
+  <h1><em>Электризующие снаряды</em> на Тактике</h1>
+  <p class="lead">Мини-гайд: 5 этапов билда для Build Planner в игре. Ставишь файлы, и игра сама показывает, какие пассивки брать и какие камни ставить.</p>
+  <div class="vid"><a class="thumb" href="https://youtu.be/WdOta2tWRZM" target="_blank" rel="noopener" aria-label="Смотреть видео на YouTube"><img src="img/preview.webp" alt="Превью видео" width="1280" height="720"><span class="play" aria-hidden="true"></span></a><a class="vcap" href="https://youtu.be/WdOta2tWRZM" target="_blank" rel="noopener">Видеогайд</a></div>
+  <div class="facts">
+    <div class="fact"><small>Класс</small><b>Наёмник → Тактик</b></div>
+    <div class="fact"><small>Оружие</small><b>Самострел</b></div>
+    <div class="fact"><small>Стартер</small><b>Да</b></div>
+    <div class="fact"><small>Обновлено</small><b>Версия 1.0</b></div>
+  </div>
+</div></section>
+
+<main><div class="wrap" style="padding-block:48px 90px">
+  <div class="guide">
+    <aside class="rail"><h4>Разделы</h4><ol id="toc"></ol></aside>
+    <article class="prose" id="notes">
+
+<nav class="mtoc" aria-label="Содержание"><h4>Разделы</h4><ol id="mtoc"></ol></nav>
+
+<h2 id="about">О билде</h2>
+<p>Тактик (Tactician) на самостреле (арбалете) для Path of Exile 2, версия 1.0. Зачистка Электризующими снарядами (Galvanic Rounds), боссы Штормовыми болтами (Stormblast Bolts) с Призрачным лучником (Projected Mirage). Билд прошёл всю кампанию и дошёл до Божественного арбитра.</p>
+<p>Билд разбит на 5 этапов: ставишь их в игру, и она сама подсвечивает, какие пассивки брать и какие камни ставить на каждом этапе. Подробности и сам процесс в видео.</p>
+
+<h2 id="download">Скачать</h2>
+<div class="dl">
+  <a class="dlb" href="files/nextezy-tactician-etapy.zip" download><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5l5-5"/><path d="M5 20h14"/></svg></span><span><b>Скачать этапы (.zip)</b><small>5 файлов .build для Build Planner</small></span></a>
+  <a class="dlb pob" href="https://poe.ninja/poe2/pob/2e3bf" target="_blank" rel="noopener"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span><span><b>PoB билда</b><small>Path of Building 2 на poe.ninja</small></span></a>
+</div>
+<p>В архиве 5 файлов: от «Taktick granata - Etap 1» до «Etap 5». Ставить надо все сразу, переключаться между ними можно прямо в игре.</p>
+
+<h2 id="install">Как установить</h2>
+<ol class="rules">
+<li><span>Скачай архив и распакуй его.</span></li>
+<li><span>Открой папку <span class="path">Документы\My Games\Path of Exile 2</span> и зайди в папку <b>BuildPlanner</b>. Если её нет, создай с таким же названием.</span></li>
+<li><span>Закинь туда все 5 файлов .build.</span></li>
+<li><span>Зайди в игру и открой дерево пассивных умений (клавиша P).</span></li>
+<li><span>Нажми синюю иконку Build Planner в левом верхнем углу дерева.</span></li>
+<li><span>Выбери нужный этап из списка.</span></li>
+<li><span>Игра подсветит на дереве пассивки, которые нужно брать, и покажет камни этого этапа.</span></li>
+</ol>
+<div class="hint"><p><b>Нет папки My Games?</b> У многих «Документы» лежат в OneDrive, тогда путь такой: <span class="path">C:\Users\имя\OneDrive\Documents\My Games\Path of Exile 2\BuildPlanner</span></p></div>
+<div class="hint"><p><b>Этапы не появились в игре?</b> Перезапусти игру. Файлы должны лежать именно в папке BuildPlanner, а не рядом с ней.</p></div>
+
+<h2 id="stages">Этапы</h2>
+<div class="tbl"><table class="stg"><thead><tr><th>Файл</th><th>Когда включать</th><th>Что главное</th></tr></thead><tbody>
+<tr><td>Etap 1</td><td>начало, до 2 восхождения</td><td>Электризующие снаряды, Огневая поддержка (Ад на земле)</td></tr>
+<tr><td>Etap 2</td><td>до 58 уровня</td><td>Штормовые болты, Призрачный лучник, Надёжный план</td></tr>
+<tr><td>Etap 3 Trinity</td><td>с 58 уровня</td><td>Триединство, перчатки Подручный творца</td></tr>
+<tr><td>Etap 4</td><td>карты, до шапки</td><td>дерево докачивается, пригвождение</td></tr>
+<tr><td>Etap 5 Okrujenie</td><td>с шапкой Удушающее веление</td><td>пассивки на окружение, Неповиновение II</td></tr>
+</tbody></table></div>
+<div class="hint warnbox"><p><b>Важно для Триединства:</b> нигде не брать увеличение урона одной стихией и не ставить Возбуждение (Innervate), иначе копится только одна стихия.</p></div>
+
+    </article>
+  </div>
+</div></main>
+<footer><div class="wrap foot">
+  <div class="foot-top"><span>© Nextezy, 2026</span><a href="/privacy/">Политика конфиденциальности</a></div>
+  <p class="foot-note">Сайт не связан с Grinding Gear Games. Path of Exile является товарным знаком Grinding Gear Games. Скриншоты из игры используются в информационных целях.</p>
+</div></footer>
+<script>
+(function(){
+  var art=document.getElementById("notes"), toc=document.getElementById("toc"), mtoc=document.getElementById("mtoc");
+  var heads=[].slice.call(art.querySelectorAll("h2[id]"));
+  heads.forEach(function(h){
+    [toc,mtoc].forEach(function(ol){ var li=document.createElement("li"), a=document.createElement("a"); a.href="#"+h.id; a.textContent=h.textContent; li.appendChild(a); ol.appendChild(li); });
+  });
+  var links=[].slice.call(toc.querySelectorAll("a"));
+  var ind=document.createElement("span"); ind.className="ind"; toc.appendChild(ind); toc.classList.add("has-ind");
+  var first=true, cur=null;
+  function place(){ var a=toc.querySelector("a.on"); if(!a) return; if(first){ind.style.transition="none";} ind.style.top=a.offsetTop+"px"; ind.style.height=a.offsetHeight+"px"; if(first){ind.offsetHeight; ind.style.transition=""; first=false;} }
+  function update(){
+    var y=window.scrollY+140, c=heads[0];
+    heads.forEach(function(h){ if(h.getBoundingClientRect().top+window.scrollY<=y) c=h; });
+    if(c===cur) return; cur=c;
+    links.forEach(function(a){ a.classList.toggle("on", a.getAttribute("href")==="#"+c.id); });
+    place();
+  }
+  window.addEventListener("scroll",update,{passive:true});
+  window.addEventListener("resize",function(){first=true;place();});
+  update();
+})();
+</script>
+<script src="/assets/hero.js?v=20261103-1"></script>
+<script src="/assets/egg.js?v=20261103-1"></script>
+</body>
+</html>

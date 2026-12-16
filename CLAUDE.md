@@ -38,6 +38,7 @@
 
 ```
 poe2/index.html       главная PoE 2 (гайды и переводы по PoE 2)
+poe2/tactician-galvanic/  мини-гайд PoE 2 «Электризующие снаряды на Тактике» (самострел/арбалет): одна страница без data.js и app.js (как notes-tatiantel2), главное: скачать архив этапов Build Planner (files/nextezy-tactician-etapy.zip, 5 файлов .build) + инструкция установки + таблица этапов; видео https://youtu.be/WdOta2tWRZM, PoB https://poe.ninja/poe2/pob/2e3bf. Скриншоты к шагам установки ждём от Никиты (список в его доке). Адреса гайдов PoE 2: /poe2/<класс>-<главный скилл>/ (решение Никиты: тактиков и арбалетов будет много)
 index.html            главная (PoE 1): шапка «Гайды / Переводы и адаптации ↓», большие карточки гайдов, внизу блок `#translations` с маленькими карточками `.tcard` (тип, название, автор). Новый перевод = новая `.tcard` в `.tr-list`
 privacy/index.html    политика конфиденциальности (Google Analytics, cookies, localStorage, GitHub Pages, контакт t.me/nextezy)
 pconc/                гайд «Отскакивающая ядовитая смесь на Следопыте» (видео https://www.youtube.com/watch?v=Hnzim144cfk в шапке)
